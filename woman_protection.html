@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Você Não Está Sozinha</title>
+    <link rel="stylesheet" href="woman_protection.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Você Não Está Sozinha</h1>
+        <p>Informação e apoio para proteger mulheres de situações de violência.</p>
+    </header>
+
+    <nav>
+        <button onclick="showSection('home')">Início</button>
+        <button onclick="showSection('violencias')">Tipos de Violência</button>
+        <button onclick="showSection('teste')">Teste de Risco</button>
+        <button onclick="showSection('acao')">O que Fazer</button>
+        <button onclick="showSection('ajuda')">Canais de Ajuda</button>
+        <button class="danger" onclick="exitQuick()">Saída Rápida</button>
+    </nav>
+
+    <section id="home" class="visible">
+        <h2>Bem-vinda</h2>
+        <p>
+            Este aplicativo educativo ajuda mulheres a identificarem sinais de violência doméstica 
+            e orienta, de forma segura, o que pode ser feito. Você não está sozinha.
+        </p>
+    </section>
+
+    <section id="violencias">
+        <h2>Tipos de Violência Doméstica</h2>
+
+        <div class="card">
+            <h3>Violência Física</h3>
+            <p>Agressões, empurrões, tapas, apertões, chutes ou qualquer força física contra você.</p>
+        </div>
+
+        <div class="card">
+            <h3>Violência Psicológica</h3>
+            <p>Ameaças, manipulação, humilhação, isolamento, insultos, controle emocional.</p>
+        </div>
+
+        <div class="card">
+            <h3>Violência Moral</h3>
+            <p>Acusações falsas, calúnias, difamação e controle da reputação.</p>
+        </div>
+
+        <div class="card">
+            <h3>Violência Patrimonial</h3>
+            <p>Controle do dinheiro, destruição de objetos, documentos, cartões ou bens.</p>
+        </div>
+
+        <div class="card">
+            <h3>Violência Sexual</h3>
+            <p>Forçar atos sexuais ou impedir o uso de métodos contraceptivos.</p>
+        </div>
+    </section>
+
+    <section id="teste">
+        <h2>Teste de Risco</h2>
+        <p>Responda sinceramente. Nada é salvo ou enviado.</p>
+
+        <form id="quizForm">
+            <label>1. Seu parceiro tenta controlar com quem você fala?</label>
+            <select name="q1"><option>Não</option><option>Sim</option></select>
+
+            <label>2. Ele te ameaça ou grita com frequência?</label>
+            <select name="q2"><option>Não</option><option>Sim</option></select>
+
+            <label>3. Ele controla seu dinheiro ou impede que você trabalhe?</label>
+            <select name="q3"><option>Não</option><option>Sim</option></select>
+
+            <label>4. Ele já te empurrou, apertou, bateu ou te segurou com força?</label>
+            <select name="q4"><option>Não</option><option>Sim</option></select>
+
+            <label>5. Você sente medo dele?</label>
+            <select name="q5"><option>Não</option><option>Sim</option></select>
+
+            <button type="button" onclick="calculateRisk()">Avaliar</button>
+        </form>
+
+        <p id="result"></p>
+    </section>
+
+    <section id="acao">
+        <h2>O que fazer se identificar sinais</h2>
+
+        <ul>
+            <li>Fale com alguém de confiança.</li>
+            <li>Prepare um plano de saída: documentos, dinheiro, contatos.</li>
+            <li>Use a saída rápida se suspeitar que alguém está te observando.</li>
+            <li>Procure ajuda profissional e denuncie quando se sentir segura.</li>
+        </ul>
+    </section>
+
+    <section id="ajuda">
+        <h2>Canais Oficiais de Ajuda</h2>
+        <div class="card">
+            <h3>📞 180 — Central de Atendimento à Mulher</h3>
+            <p>Gratuito, 24h, sigiloso.</p>
+        </div>
+
+        <div class="card">
+            <h3>📞 190 — Emergência</h3>
+            <p>Em caso de perigo imediato.</p>
+        </div>
+
+        <div class="card">
+            <h3>Chat Online</h3>
+            <p>Atendimento digital do governo para violência contra a mulher.</p>
+        </div>
+    </section>
+
+    <script src="woman_protection.js"></script>
+</body>
+</html>

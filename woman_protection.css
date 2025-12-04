@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fdfdfd;
+    color: #333;
+}
+
+header {
+    background: #b2004c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background: #eee;
+    padding: 10px;
+    gap: 10px;
+}
+
+nav button {
+    padding: 10px 15px;
+    border: none;
+    background: #b2004c;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+nav button.danger {
+    background: #444;
+}
+
+section {
+    display: none;
+    padding: 20px;
+}
+
+.visible {
+    display: block;
+}
+
+.card {
+    padding: 15px;
+    background: #ffe2ed;
+    border-left: 5px solid #b2004c;
+    margin-bottom: 15px;
+}
+
+form label {
+    display: block;
+    margin-top: 10px;
+}
+
+form select {
+    width: 100%;
+    padding: 6px;
+    margin-top: 5px;
+    border-radius: 5px;
+}
+
+button {
+    margin-top: 15px;
+    background: #b2004c;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+#result {
+    margin-top: 20px;
+    font-weight: bold;
+}
